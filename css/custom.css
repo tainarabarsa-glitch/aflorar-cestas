@@ -286,3 +286,50 @@ html, body {
 }
 
 .trust-line .trust-link { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Cards de cestas: hierarquia título > "Ver itens" + setinha */
+.inicio_de-lista-de-produtos-de-ecommerce_title-wrapper > div:first-child:not(.text-size-small-2) {
+  font-family: Ubuntu, Helvetica, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_question {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 0 4px;
+  text-align: center;
+}
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_question .text-size-medium-42.text-weight-bold {
+  float: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #596d2d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(89, 109, 45, 0.35);
+}
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_icon-wrapper {
+  display: none;
+}
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_question::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid #596d2d;
+  border-bottom: 2px solid #596d2d;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.25s ease;
+}
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_question.is-open::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_question:hover .text-weight-bold {
+  text-decoration-color: #596d2d;
+}
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_answer .paragraph-9 {
+  text-align: center;
+}
