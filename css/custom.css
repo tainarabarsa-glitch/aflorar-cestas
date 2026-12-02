@@ -59,7 +59,10 @@ html, body {
   background: #faf6f1;
   border: 1px solid #e8d9c5;
   border-radius: 16px;
-  padding: 28px 32px;
+  padding: 44px 48px;
+  width: 100%;
+  margin-top: 56px;
+  margin-bottom: 72px;
 }
 .corporate-teaser-text h3 {
   font-family: 'Afacad', sans-serif;
@@ -78,10 +81,25 @@ html, body {
 .corporate-teaser-btn {
   flex-shrink: 0;
   white-space: nowrap;
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  background: #3a2e28;
+  color: #fff;
+  border-radius: 30px;
+  padding: 13px 26px;
+  text-decoration: none;
 }
+.corporate-teaser-btn:hover { background: #2a2019; color: #fff; }
 @media (max-width: 767px) {
-  .corporate-teaser { flex-direction: column; align-items: flex-start; }
+  .corporate-teaser { flex-direction: column; align-items: flex-start; padding: 32px 24px; margin-top: 40px; margin-bottom: 48px; }
 }
+
+/* "Ainda tem dúvidas?" centralizado */
+.duvidas-cta { display: flex; justify-content: center; text-align: center; }
+.duvidas-cta .max-width-medium { margin-left: auto; margin-right: auto; }
+.duvidas-cta .margin-top { justify-content: center; }
+.duvidas-cta .button-group { display: flex; justify-content: center; }
 
 /* Diferenciais da página Aflorar Corporativo */
 .corporate-features {
