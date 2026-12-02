@@ -191,14 +191,32 @@ html, body {
 
 /* Cabeçalhos de categoria dentro do catálogo (cada categoria tem seu próprio grid) */
 .category-heading {
-  font-size: 22px;
-  font-weight: 700;
-  margin: 48px 0 20px;
-  color: #3a2e28;
-  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 24px;
   width: 100%;
+  margin: 88px 0 36px;
+  font-family: 'Afacad', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  color: #304907;
+  text-align: center;
+  scroll-margin-top: 96px;
 }
-.category-heading:first-of-type { margin-top: 0; }
+.category-heading::before,
+.category-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #c9d2b8;
+}
+.category-heading:first-of-type { margin-top: 48px; }
+@media (max-width: 767px) {
+  .category-heading { font-size: 1.6rem; gap: 14px; margin: 64px 0 28px; }
+  .category-heading:first-of-type { margin-top: 48px; }
+}
 
 /* Selo "mais pedida" */
 .badge-mais-pedida {
@@ -330,6 +348,24 @@ html, body {
 .inicio_de-lista-de-produtos-de-ecommerce_content .faq5_question:hover .text-weight-bold {
   text-decoration-color: #596d2d;
 }
+.inicio_de-lista-de-produtos-de-ecommerce_content .faq5_answer .max-width-large {
+  display: flex;
+  justify-content: center;
+}
 .inicio_de-lista-de-produtos-de-ecommerce_content .faq5_answer .paragraph-9 {
+  text-align: left;
+  width: fit-content;
+  max-width: 100%;
+  margin: 8px auto 0;
+}
+
+/* Espaço entre a foto e o nome da cesta */
+.inicio_de-lista-de-produtos-de-ecommerce_title-wrapper > div:first-child:not(.text-size-small-2) {
+  margin-top: 12px;
+}
+
+/* Título do topo centralizado */
+.heading-style-h1-2 {
   text-align: center;
+  width: 100%;
 }
